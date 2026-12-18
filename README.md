@@ -39,7 +39,7 @@ Pandas · GeoPandas · Docker · Git · QGIS · GitHub Actions
 
 ## GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=silitnop&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=silitnop&show_icons=true&theme=github_dark&hide_border=true&cache_seconds=1800)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=silitnop&layout=compact&theme=github_dark&hide_border=true&langs_count=6)
 
