@@ -8,8 +8,6 @@ Currently working on:
 - **CineStream** — Building an analytical layer on a warehouse containing 32 million ratings.
 - **DECIDO** — Developing a food recommendation web application with Laravel.
 
-Currently exploring data warehousing, ML pipelines, and database optimization.
-
 Open to Data Engineering internships and project collaborations.
 
 ---
